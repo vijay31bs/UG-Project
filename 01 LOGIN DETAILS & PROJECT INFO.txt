@@ -1,0 +1,20 @@
+
+Admin Login Details
+----------------------------
+Email   : admin@gmail.com
+Password: Password@123
+------------------------------
+
+Teacher Login Details
+------------------------
+Email   : dh@gmail.com
+Password: pass123
+------------------------------
+** Default password for teacher's account: pass123 **
+
+student Login Details
+------------------------
+Email   : sm@gmail.com
+Password: pass123
+------------------------------
+** Default password for student's account: pass123 **
